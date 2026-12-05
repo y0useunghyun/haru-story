@@ -34,6 +34,22 @@ img,video{display:block}
 .part img{width:clamp(48px,5vw,72px);margin:0 auto}
 .part h2{margin-top:clamp(16px,3vh,28px);font-family:'Galmuri11','IBM Plex Sans KR',sans-serif;font-weight:400;font-size:clamp(48px,7vw,104px);line-height:1.1}
 .part p{margin-top:clamp(10px,2vh,18px);font-size:clamp(17px,1.8vw,26px);font-weight:500}
+.plan{display:grid;gap:clamp(8px,1.8vh,18px);max-width:640px}
+.plan div{display:grid;grid-template-columns:7.5em 1fr;gap:12px;align-items:baseline}
+.plan dt{font-size:clamp(14px,1.15vw,17px)}
+.plan dd{margin:0;font-size:clamp(15px,1.35vw,20px);font-weight:600;line-height:1.45}
+/* AI 장: 구현한 것 한 줄 + 제안 → 판단 표 */
+.stage--ai{flex-direction:column;align-items:stretch;justify-content:center;gap:clamp(12px,2.4vh,24px);width:100%;max-width:1180px;margin:0 auto}
+.made{font-size:clamp(15px,1.3vw,19px);line-height:1.55}
+.made b{margin-right:10px}
+.aitab{width:100%;border-collapse:collapse;font-size:clamp(14px,1.25vw,18px);line-height:1.45}
+.aitab th,.aitab td{padding:clamp(6px,1.1vh,11px) 12px;border-bottom:2px dashed rgba(59,42,32,.25);text-align:left;vertical-align:top}
+.aitab thead th{font-weight:600;border-bottom:3px solid var(--line)}
+.aitab th[scope=row]{width:4.5em;padding-left:0}
+.aitab td:nth-child(2){width:38%}
+.tag{display:inline-block;padding:2px 10px;border:2px solid var(--line);border-radius:4px;font-weight:600;font-size:.9em;background:#fff}
+.tag--pick{background:var(--soft)}
+.tag--no{background:var(--line);color:#fff}
 .side__m[aria-pressed=true]{background:var(--yellow)}
 .side__b[hidden]{display:block;visibility:hidden}
 [data-half=up] .s{cursor:n-resize}
@@ -62,9 +78,6 @@ figcaption{font-size:clamp(16px,1.4vw,20px);font-weight:500;text-align:center}
 .stage--open .crop{flex:none;width:min(50vw,calc((100vh - 300px)*1.25),760px);border-width:4px;border-radius:24px;box-shadow:6px 6px 0 rgba(30,27,24,.25)}
 
 /* 3. 예상과 확인 계획 */
-.plan{display:grid;gap:clamp(18px,3.6vh,36px);max-width:560px}
-.plan dt{font-size:clamp(16px,1.4vw,20px);font-weight:500}
-.plan dd{margin-top:6px;font-size:clamp(18px,1.9vw,28px);font-weight:600;line-height:1.5}
 
 /* 4·5. 실제로 들은 말 = 대화창 말풍선 */
 .stage--quotes{flex-direction:column;align-items:stretch;gap:clamp(16px,3.2vh,36px);width:100%;max-width:1180px;margin:0 auto}
@@ -131,6 +144,9 @@ cite{display:block;margin-top:12px;font-style:normal;font-size:clamp(16px,1.4vw,
   .crop--pre img{object-position:50% 30%}   /* 내 말 「오늘 시험 망쳤어」가 잘리지 않게 */
   .stage--ver figure > p{min-height:3.1em}
   .vs{gap:2px;font-size:14px}
+  .aitab{font-size:14px}
+  .aitab th,.aitab td{padding:4px 10px}
+  .made{font-size:14px}
 }
 /* 폰: 위에서 아래로 */
 @media (max-width:899px),(max-height:599px){
@@ -140,6 +156,12 @@ cite{display:block;margin-top:12px;font-style:normal;font-size:clamp(16px,1.4vw,
   .s{padding:40px 20px}
   .s + .s{min-height:0}   /* 첫 장만 화면 가득, 나머지는 내용만큼 */
   .s--part{padding:72px 20px}
+  .aitab,.aitab tbody,.aitab tr,.aitab td,.aitab th{display:block;width:auto!important}
+  .aitab thead{display:none}
+  .aitab tr{padding:10px 0;border-bottom:2px dashed rgba(59,42,32,.25)}
+  .aitab th,.aitab td{border:0;padding:2px 0}
+  .aitab td:nth-child(2)::before{content:'AI 제안 · ';font-weight:600}
+  .aitab td:nth-child(3)::before{content:'내 판단 · ';font-weight:600}
   .stage{flex:1 0 auto;flex-wrap:wrap}
   .stage > .shot{height:auto;width:min(78vw,320px)}
   .stage > figure{height:auto}
