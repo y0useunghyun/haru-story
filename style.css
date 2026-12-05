@@ -15,6 +15,10 @@ img,video{display:block}
 .vn{flex:none;width:100%;max-width:1180px;margin:0 auto;padding:clamp(18px,2.6vh,28px) clamp(20px,2.4vw,36px);border:3px solid var(--line);border-radius:4px;background:#fff;box-shadow:5px 5px 0 var(--line)}
 .vn h2{font-family:'Galmuri11','IBM Plex Sans KR',sans-serif;font-weight:400;font-size:clamp(22px,3.06vw,44px);line-height:1.35}
 .vn p{margin-top:10px;font-size:clamp(16px,1.5vw,22px);line-height:1.6}
+.ai{display:grid;gap:6px;margin-top:10px;font-size:clamp(16px,1.5vw,22px);line-height:1.5}
+.ai div{display:grid;grid-template-columns:9.5em 1fr;gap:12px}
+.ai dt{font-weight:600}
+.ai dd{margin:0}
 .go{display:inline-flex;align-items:center;min-height:48px;margin-top:16px;padding:0 20px;border:3px solid var(--line);border-radius:4px;background:var(--soft);color:var(--line);font-size:18px;font-weight:600;text-decoration:none}
 .go::before{content:'▶';margin-right:8px;font-size:.8em}
 .go:active{transform:translate(1px,1px)}
@@ -100,6 +104,7 @@ cite{display:block;margin-top:12px;font-style:normal;font-size:clamp(16px,1.4vw,
   .vn{padding:14px 24px}
   .vn h2{font-size:clamp(22px,2.5vw,33px)}
   .vn p{margin-top:6px;font-size:17px;line-height:1.5}
+  .ai{margin-top:6px;gap:2px;font-size:17px}
   .go{min-height:44px;margin-top:10px}
   blockquote p{padding:14px 20px;font-size:22px}
   .stage--quotes{gap:20px}
@@ -126,6 +131,8 @@ cite{display:block;margin-top:12px;font-style:normal;font-size:clamp(16px,1.4vw,
   .stage--open{flex-direction:column;flex-wrap:nowrap;gap:24px}
   .stage--open .crop{width:100%;max-width:440px}
   .vn{padding:18px}
+  .ai div{grid-template-columns:1fr;gap:0}
+  .ai{gap:10px}
   .stage > .shot{aspect-ratio:1/2}
   .stage--from{flex-wrap:nowrap;align-items:flex-start;gap:12px}
   .stage--from > figure{flex:1 1 0}
