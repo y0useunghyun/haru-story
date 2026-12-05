@@ -60,13 +60,15 @@ figcaption{font-size:clamp(16px,1.4vw,20px);font-weight:500;text-align:center}
 .plan dd{margin-top:6px;font-size:clamp(18px,1.9vw,28px);font-weight:600;line-height:1.5}
 
 /* 4·5. 실제로 들은 말 = 대화창 말풍선 */
-.stage--quotes{flex-direction:column;align-items:stretch;gap:clamp(24px,5vh,56px);width:100%;max-width:1180px;margin:0 auto}
+.stage--quotes{flex-direction:column;align-items:stretch;gap:clamp(16px,3.2vh,36px);width:100%;max-width:1180px;margin:0 auto}
 blockquote{align-self:flex-start;max-width:min(100%,800px)}
 blockquote p{padding:clamp(16px,2vw,28px) clamp(18px,2.2vw,32px);border:3px solid var(--line);border-radius:4px;background:#fff;box-shadow:4px 4px 0 rgba(59,42,32,.25);font-size:clamp(19px,2.2vw,32px);font-weight:500;line-height:1.5}
 blockquote.r{align-self:flex-end}
 blockquote.r p{background:var(--soft)}
 cite{display:block;margin-top:12px;font-style:normal;font-size:clamp(16px,1.4vw,20px)}
 .r cite{text-align:right}
+.ask p{padding:12px 22px;font-size:clamp(16px,1.6vw,24px)}   /* 내 질문은 작게, 대답이 주인공 */
+.ask cite{margin-top:6px}
 
 /* 6·7. 나란히 세 개 */
 .stage--ver{width:100%;max-width:1180px;margin:0 auto;gap:clamp(20px,2.6vw,40px)}
@@ -81,7 +83,7 @@ cite{display:block;margin-top:12px;font-style:normal;font-size:clamp(16px,1.4vw,
 .crop--chat img{transform:scale(1.05)}   /* 캡처에 같이 찍힌 테두리·그림자는 밖으로 */
 
 /* 마지막: 캐릭터 한 명 = 실제 한 명 */
-.stage--end{justify-content:space-between;width:100%;max-width:1180px;margin:0 auto}
+.stage--end{width:100%;max-width:1180px;margin:0 auto}
 .count{--col:13;flex:none;width:min(56vw,calc((100vh - 300px)*1.6),800px)}
 .count p{font-size:clamp(17px,1.6vw,24px);font-weight:500}
 .count b{margin-right:6px;font-family:'Galmuri11','IBM Plex Sans KR',sans-serif;font-weight:400;font-size:1.8em}
@@ -109,7 +111,8 @@ cite{display:block;margin-top:12px;font-style:normal;font-size:clamp(16px,1.4vw,
   .ai{margin-top:6px;gap:2px;font-size:17px}
   .go{min-height:44px;margin-top:10px}
   blockquote p{padding:14px 20px;font-size:22px}
-  .stage--quotes{gap:20px}
+  .stage--quotes{gap:12px}
+  .ask p{padding:10px 18px;font-size:17px}
   .crop--chat,.crop--past{aspect-ratio:350/225}
   .stage--open .crop{aspect-ratio:350/257}
   .crop--chat img{object-position:50% 100%}
