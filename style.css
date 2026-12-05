@@ -77,11 +77,16 @@ cite{display:block;margin-top:12px;font-style:normal;font-size:clamp(16px,1.4vw,
 .ask cite{margin-top:6px}
 
 /* 6·7. 나란히 세 개 */
-.stage--ver{width:100%;max-width:1180px;margin:0 auto;gap:clamp(20px,2.6vw,40px)}
+.stage--ver{width:100%;max-width:1180px;margin:0 auto;gap:clamp(20px,2.6vw,40px);flex-wrap:wrap;align-content:center;align-items:flex-start}   /* 세 칸 윗줄 맞추고 묶음은 가운데 */
 .stage--ver > figure{flex:1 1 0;height:auto;align-items:stretch}
 .stage--ver figcaption{font-size:clamp(17px,1.5vw,22px);text-align:left}
 .stage--ver b{font-weight:600}
 .stage--ver figure > p{min-height:3.1em;font-size:clamp(16px,1.35vw,20px);line-height:1.55}
+/* V1→V2→V3: 단계마다 처음·바꾼 것 / 왜 / 반응 */
+.vs{display:grid;gap:6px;font-size:clamp(14px,1.15vw,17px);line-height:1.45}
+.vs div{display:grid;grid-template-columns:4.2em 1fr;gap:8px}
+.vs dt{font-weight:600}
+.vs dd{margin:0}
 .crop{overflow:hidden;aspect-ratio:350/257;border:3px solid var(--ink);border-radius:16px;background:#FFF8EC}
 .crop img{width:100%;height:100%;object-fit:cover}
 .crop--past img{object-position:50% 100%}
@@ -124,6 +129,7 @@ cite{display:block;margin-top:12px;font-style:normal;font-size:clamp(16px,1.4vw,
   .crop--chat img{object-position:50% 100%}
   .crop--pre img{object-position:50% 30%}   /* 내 말 「오늘 시험 망쳤어」가 잘리지 않게 */
   .stage--ver figure > p{min-height:3.1em}
+  .vs{gap:2px;font-size:14px}
 }
 /* 폰: 위에서 아래로 */
 @media (max-width:899px),(max-height:599px){
