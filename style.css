@@ -1,0 +1,88 @@
+/* 하루와 같은 값: 노랑 #FFC93C, 크림 #FFF8EC, 도트 테두리 #3B2A20, 아래 대화 상자 */
+:root{--ink:#1E1B18;--line:#3B2A20;--yellow:#FFC93C;--cream:#FFF8EC;--soft:#FFF3C4;--pad:clamp(20px,3.4vw,56px)}
+*{box-sizing:border-box}
+html{background:var(--cream)}
+body{margin:0;color:var(--line);font-family:'IBM Plex Sans KR',-apple-system,sans-serif;word-break:keep-all;-webkit-font-smoothing:antialiased}
+h1,h2,p,figure,blockquote,dl,dd{margin:0}
+img,video{display:block}
+.px{image-rendering:pixelated}
+
+/* 한 장 = 위에 보여줄 것, 아래에 대화 상자 */
+.s{min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;gap:clamp(20px,3.4vh,36px);padding:var(--pad);background:var(--cream)}
+.s--yellow{background:var(--yellow)}
+.stage{flex:1 1 0;min-height:0;display:flex;justify-content:center;align-items:center;gap:clamp(24px,5vw,88px)}
+.vn{flex:none;width:100%;max-width:1180px;margin:0 auto;padding:clamp(18px,2.6vh,28px) clamp(20px,2.4vw,36px);border:3px solid var(--line);border-radius:4px;background:#fff;box-shadow:5px 5px 0 var(--line)}
+.vn h1,.vn h2{font-family:'Galmuri11','IBM Plex Sans KR',sans-serif;font-weight:400;font-size:clamp(22px,3.06vw,44px);line-height:1.35}
+.vn p{margin-top:10px;font-size:clamp(16px,1.5vw,22px);line-height:1.6}
+.go{display:inline-flex;align-items:center;min-height:48px;margin-top:16px;padding:0 20px;border:3px solid var(--line);border-radius:4px;background:var(--soft);color:var(--line);font-size:18px;font-weight:600;text-decoration:none}
+.go::before{content:'▶';margin-right:8px;font-size:.8em}
+.go:active{transform:translate(1px,1px)}
+:focus-visible{outline:3px solid #B3502A;outline-offset:3px}
+
+/* 폰 화면 */
+.shot{width:auto;height:100%;max-width:100%;object-fit:contain;border:clamp(5px,.6vw,8px) solid var(--ink);border-radius:clamp(18px,2vw,28px);background:#fff;box-shadow:6px 6px 0 rgba(30,27,24,.25)}
+.stage > .shot{height:min(100%,780px)}
+figcaption{font-size:clamp(16px,1.4vw,20px);font-weight:500;text-align:center}
+.stage > figure{display:flex;flex-direction:column;align-items:center;gap:14px;height:100%;min-width:0}
+.stage > figure > .shot{flex:1 1 0;min-height:0;height:auto}
+
+/* 1. 빈 입력칸 */
+.stage--open{position:relative;flex-direction:column;gap:clamp(16px,3vh,32px)}
+.logo{position:absolute;left:0;top:0;width:180px}
+.hero{height:min(38vh,364px);width:auto}
+.bigsay{display:flex;gap:clamp(10px,1.4vw,20px);width:min(100%,860px)}
+.bigsay span{flex:1;display:flex;align-items:center;height:clamp(60px,12vh,112px);padding:0 clamp(20px,3vw,44px);border:4px solid var(--ink);border-radius:clamp(20px,3vw,36px);background:#fff;font-size:clamp(18px,2.6vw,36px);color:#6B6F69}
+.bigsay i{flex:none;display:grid;place-items:center;height:clamp(60px,12vh,112px);aspect-ratio:1;border:4px solid var(--ink);border-radius:50%;background:#FFD23F;box-shadow:4px 4px 0 var(--ink);font-style:normal;font-weight:600;font-size:clamp(24px,3.4vw,48px);color:var(--ink)}
+
+/* 3. 예상과 확인 계획 */
+.plan{display:grid;gap:clamp(18px,3.6vh,36px);max-width:560px}
+.plan dt{font-size:clamp(16px,1.4vw,20px);font-weight:500}
+.plan dd{margin-top:6px;font-size:clamp(18px,1.9vw,28px);font-weight:600;line-height:1.5}
+
+/* 4·5. 실제로 들은 말 = 대화창 말풍선 */
+.stage--quotes{flex-direction:column;align-items:stretch;gap:clamp(24px,5vh,56px);width:100%;max-width:1180px;margin:0 auto}
+blockquote{align-self:flex-start;max-width:min(100%,800px)}
+blockquote p{padding:clamp(16px,2vw,28px) clamp(18px,2.2vw,32px);border:3px solid var(--line);border-radius:4px;background:#fff;box-shadow:4px 4px 0 rgba(59,42,32,.25);font-size:clamp(19px,2.2vw,32px);font-weight:500;line-height:1.5}
+blockquote.r{align-self:flex-end}
+blockquote.r p{background:var(--soft)}
+cite{display:block;margin-top:12px;font-style:normal;font-size:clamp(16px,1.4vw,20px)}
+.r cite{text-align:right}
+
+/* 6·7. 나란히 세 개 */
+.stage--ver{width:100%;max-width:1180px;margin:0 auto;gap:clamp(20px,2.6vw,40px)}
+.stage--ver > figure{flex:1 1 0;height:auto;align-items:stretch}
+.stage--ver figcaption{font-size:clamp(17px,1.5vw,22px);text-align:left}
+.stage--ver b{font-weight:600}
+.stage--ver figure > p{min-height:3.1em;font-size:clamp(16px,1.35vw,20px);line-height:1.55}
+.crop{overflow:hidden;aspect-ratio:350/257;border:3px solid var(--ink);border-radius:16px;background:#FFF8EC}
+.crop img{width:100%;height:100%;object-fit:cover}
+.crop--past img{object-position:50% 100%}
+.crop--edit img{object-position:50% 72%}
+.crop--chat{background:#fff}
+.crop--chat img{transform:scale(1.05)}   /* 캡처에 같이 찍힌 테두리·그림자는 밖으로 */
+
+/* 컴퓨터: 한 장씩 딱 맞게 */
+@media (min-width:900px) and (min-height:600px){
+  html{scroll-snap-type:y mandatory}
+  .s{height:100vh;height:100dvh;scroll-snap-align:start;overflow:hidden}
+}
+/* 폰: 위에서 아래로 */
+@media (max-width:899px){
+  .s{padding:40px 20px}
+  .s + .s{min-height:0}   /* 첫 장만 화면 가득, 나머지는 내용만큼 */
+  .stage{flex:1 0 auto;flex-wrap:wrap}
+  .stage > .shot{height:auto;width:min(78vw,320px)}
+  .stage > figure{height:auto}
+  .stage > figure > .shot{flex:none;width:min(70vw,280px)}
+  .stage--ver,.stage--talk{flex-direction:column;flex-wrap:nowrap;gap:32px}
+  .stage--ver > figure{flex:none;width:100%;max-width:440px}
+  .stage--ver figure > p{min-height:0}
+  .logo{position:static;width:135px}
+  .hero{height:208px}
+  .vn{padding:18px}
+  .stage > .shot{aspect-ratio:1/2}
+  .bigsay span,.bigsay i{height:60px;border-width:3px}
+  .stage--from{flex-wrap:nowrap;align-items:flex-start;gap:12px}
+  .stage--from > figure{flex:1 1 0}
+  .stage--from > figure > .shot{width:100%;border-width:3px;border-radius:14px;box-shadow:3px 3px 0 rgba(30,27,24,.25)}
+}

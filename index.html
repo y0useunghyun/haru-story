@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>하루 — 당연히 누를 줄 알았다</title>
+<meta name="description" content="하루를 만들고, 사람들에게 보여 주고, 고친 과정. 유승현">
+<meta name="theme-color" content="#FFC93C">
+<link rel="icon" href="img/char.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/galmuri@2.40.3/dist/galmuri.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+
+<section class="s s--yellow">
+  <div class="stage stage--open">
+    <img class="px logo" src="img/logo.png" alt="하루">
+    <img class="px hero" src="img/char.png" alt="하루의 도트 캐릭터">
+    <div class="bigsay" role="img" aria-label="비어 있는 대화 입력칸"><span>예: 좋아, 그냥 그래</span><i>↑</i></div>
+  </div>
+  <div class="vn"><h1>당연히 누를 줄 알았다</h1><p>웹/앱 디자인 최종발표, 유승현</p></div>
+</section>
+
+<section class="s">
+  <div class="stage stage--from">
+    <figure><img class="shot" src="img/health.jpg" alt="아이폰 건강 앱 요약 화면"><figcaption>아이폰 건강 데이터</figcaption></figure>
+    <figure><img class="shot" src="img/swim.jpg" alt="수영 운동 기록 화면"><figcaption>수영 기록</figcaption></figure>
+    <figure><img class="shot" src="img/recipe.jpg" alt="Gemini에게 단백질 높은 반찬 레시피를 물어본 화면"><figcaption>Gemini에게 물어본 레시피</figcaption></figure>
+  </div>
+  <div class="vn"><h2>건강 기록이 좀 더 쉽게 유지됐으면</h2><p>나는 건강 기록에 신경을 많이 쓴다. 식단까지 한번에 기록하고 싶었고, 꾸준히 못 하는 사람의 부담을 내려 주는 서비스가 있으면 좋겠다고 생각했다.</p></div>
+</section>
+
+<section class="s">
+  <div class="stage stage--talk">
+    <video class="shot" src="img/talk.mp4" poster="img/talk.png" width="780" height="1560" muted loop playsinline preload="metadata" aria-label="캐릭터가 기분, 잠, 점심을 묻고 한 줄씩 대답하는 화면"></video>
+    <dl class="plan">
+      <div><dt>누구에게</dt><dd>기록을 3일 넘게 못 이어 가는 사람,<br>기록 앱이 부담스러운 사람</dd></div>
+      <div><dt>무엇을 확인하려고</dt><dd>다른 기록 앱보다 오래 이어지는지<br>안 들어온 이유와 막힌 곳은 어디인지<br>기록하는 느낌인지, 대화하는 느낌인지</dd></div>
+      <div><dt>어떻게</dt><dd>질문 3개, 직접 관찰, Clarity</dd></div>
+    </dl>
+  </div>
+  <div class="vn"><h2>캐릭터에 정이 붙으면 기록도 이어질 것이다</h2><p>캐릭터가 먼저 묻고, 한 줄로 답하면 기록이 된다. 애착이 생기면 꾸준히 못 하던 사람도 이어 갈 거라고 예상했다.</p></div>
+</section>
+
+<section class="s">
+  <div class="stage stage--quotes">
+    <blockquote><p>끝 말 대부분 ~~했구나해서 내가 한 말에 공감을 잘해주는 것 같아 대화하는 느낌이 강했음</p><cite>20대 공대 대학생</cite></blockquote>
+    <blockquote class="r"><p>챙김을 받는 것 같았다.</p><cite>30대 공무원</cite></blockquote>
+  </div>
+  <div class="vn"><h2>딱딱할 줄 알았는데 따뜻하다고 했다</h2><p>AI API로 불러오는 대답이라 딱딱할 줄 알았다. 11월 19일부터 30일까지 처음 들어온 17명 중 4명이 공감이나 챙김을 받는 느낌을 말했다.</p></div>
+</section>
+
+<section class="s">
+  <div class="stage stage--quotes">
+    <blockquote><p>기록앱이라고 해서 들어갔는데 커스터마이징을 하고 캐릭터와 대화를 해서 처음엔 기록을 어떻게 하는거지?라는 생각이 들었다.</p><cite>20대 체육 대학생</cite></blockquote>
+    <blockquote class="r"><p>뭘 눌러야 할지보단 사용법을 잘 모르겠음</p><cite>20대 미용사</cite></blockquote>
+  </div>
+  <div class="vn"><h2>친절하지 않았구나</h2><p>입력칸이 바로 밑에 있으니 당연히 눌러서 대화해 볼 줄 알았다. 내 서비스에 대한 너무 큰 확신이었고, 자만이었다.</p></div>
+</section>
+
+<section class="s">
+  <div class="stage stage--ver">
+    <figure><figcaption><b>V1</b> 캐릭터가 질문한다</figcaption><div class="crop crop--chat"><img src="img/v1-chat.png" alt="V1 대화창: 지금 기분은 어때요?"></div><p>기록하는 법, 사용법을 모르겠다는 사람이 2명</p></figure>
+    <figure><figcaption><b>V2</b> 한 줄만 말해 달라고 한다</figcaption><div class="crop crop--chat"><img src="img/v2-chat.png" alt="V2 대화창: 오늘 뭐 했는지 한 줄만 말해 줄래요?"></div><p>“첫 대화를 어떻게 해야할지 몰랐다.”<br>40대 공무원</p></figure>
+    <figure><figcaption><b>V3</b> 눌러서 답한다</figcaption><div class="crop crop--chat"><img src="img/v3-chat.png" alt="V3 대화창: 밥 먹었어, 잘 잤어, 그냥 쉬었어 버튼이 생김"></div><p>12월 5일에 올렸고, 반응을 확인하고 있다</p></figure>
+  </div>
+  <div class="vn"><h2>쓰게 하지 말고, 누르게 하자</h2><p>대화처럼 보이려고 고르는 버튼을 모두 없앴었다. 안내를 바꿔도 막히는 사람이 있어서, 첫 대화에만 버튼을 다시 넣었다.</p></div>
+</section>
+
+<section class="s">
+  <div class="stage stage--ver">
+    <figure><figcaption><b>사용자가 원한 것</b></figcaption><div class="crop crop--past"><img src="img/past.png" alt="달력에서 지난 날을 대화로 남기거나 간단히 적는 버튼"></div><p>지난 날도 달력에서 기록하기</p></figure>
+    <figure><figcaption><b>내가 필요했던 것</b></figcaption><div class="crop crop--edit"><img src="img/edit.png" alt="꾸미기 창에서 머리를 입어 보고 코인으로 사는 화면"></div><p>꾸미기 창에서 입어 보고 바로 사기</p></figure>
+    <figure><figcaption><b>AI와 판단한 것</b></figcaption><div class="crop crop--chat"><img src="img/v3-chat.png" alt="첫 대화 버튼 세 개"></div><p>고칠 것 3개 중 첫 대화 하나만 바꾸기</p></figure>
+  </div>
+  <div class="vn"><h2>부족한 부분이 조금씩 채워졌다</h2><p>질문이 가끔 귀찮다는 말이 있었지만 그대로 뒀다. 먼저 말 걸어 줘서 편했다는 사람도 있었다. 14일 동안 먼저 시험하자는 AI의 제안은 거절하고, 만들어서 보여 주는 쪽을 골랐다.</p></div>
+</section>
+
+<section class="s s--yellow">
+  <div class="stage"><img class="shot" src="img/home.png" alt="지금의 하루 홈 화면"></div>
+  <div class="vn"><h2>캐릭터와 정은 생겼지만 꾸준함은 아직이다</h2><p>17명 중 다시 들어온 사람은 4명이다. 더 오래 이어졌다고 답했지만 첫 방문 기록만 있는 사람도 3명 있었다.</p><a class="go" href="https://y0useunghyun.github.io/haru2/">하루 열어보기</a></div>
+</section>
+
+</main>
+<script>
+// 발표용: 방향키·스페이스로 한 장씩. 영상은 보일 때만 재생
+const slides = [...document.querySelectorAll('.s')];
+const still = matchMedia('(prefers-reduced-motion:reduce)').matches;
+addEventListener('keydown', e => {
+  if (e.metaKey || e.ctrlKey || e.altKey || e.target.closest('a,video')) return;
+  const step = {ArrowRight:1, ArrowDown:1, PageDown:1, ' ':e.shiftKey ? -1 : 1, ArrowLeft:-1, ArrowUp:-1, PageUp:-1}[e.key];
+  if (!step) return;
+  e.preventDefault();
+  const now = slides.reduce((a, s, i) => Math.abs(s.getBoundingClientRect().top) < Math.abs(slides[a].getBoundingClientRect().top) ? i : a, 0);
+  slides[Math.max(0, Math.min(slides.length - 1, now + step))].scrollIntoView({behavior:still ? 'auto' : 'smooth'});
+});
+const video = document.querySelector('video');
+if (still) video.controls = true;
+else new IntersectionObserver(([e]) => { if (e.isIntersecting) video.play().catch(() => { video.controls = true; }); else video.pause(); }, {threshold:.4}).observe(video);
+</script>
+</body>
+</html>
