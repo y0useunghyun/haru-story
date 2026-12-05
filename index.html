@@ -14,7 +14,7 @@
 <link rel="icon" href="img/char.png">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600&display=swap">
 <link rel="preload" href="font/Galmuri11.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=e15deb7f">
+<link rel="stylesheet" href="style.css?v=0fc9fd38">
 </head>
 <body>
 <main>
@@ -117,7 +117,7 @@
 
 <section class="s">
   <div class="stage stage--ai">
-    <table class="aitab"><thead><tr><th></th><th scope="col">AI 제안</th><th scope="col">내 판단</th><th scope="col">왜</th></tr></thead><tbody><tr><th scope="row"><span class="tag tag--pick">고름</span></th><td>기록을 받는 방법 3가지를 내고 하나를 고르자고 했다</td><td>캐릭터가 먼저 묻고, 대답하게</td><td>사람들이 입력해야 한다는 걸 전혀 모를 것 같았다</td></tr><tr><th scope="row"><span class="tag tag--fix">고침</span></th><td>기분·잠 질문에는 누르는 대답 버튼(좋아·보통·힘들어 등)을 남기자</td><td>버튼을 전부 지우고, 캐릭터가 물어보게</td><td>대화처럼 보여야 했다. 그런데 처음 온 사람이 막혀서, V3에서 첫 대화에만 다시 넣었다</td></tr><tr><th scope="row"><span class="tag tag--fix">고침</span></th><td>먹은 음식을 알아듣는 방법: 단어 목록 · AI · 둘 섞기</td><td>단어 목록만 크게</td><td>짧은 대답이면 충분하고, 서버 없이 GitHub에서도 열리게 하고 싶었다. 써 보니 대화가 안 이어져서 못 알아들은 말만 AI에게 넘겼다</td></tr><tr><th scope="row"><span class="tag tag--no">거절</span></th><td>14일 동안 사람들에게 먼저 써 보게 하고, 기능은 그 결과를 보고 만들자</td><td>마을·친구까지 먼저 다 만들어서 보여 주기</td><td>일단 만들어서 내는 게 낫다고 봤다</td></tr><tr><th scope="row"><span class="tag tag--no">거절</span></th><td>코인·레벨 같은 숫자 보상은 넣지 말자 (처음 정한 원칙)</td><td>코인·가게·레벨을 넣기</td><td>돌아오는 사람만 생각했고, 매일 오는 사람에게 줄 보상이 없었다</td></tr><tr><th scope="row"><span class="tag tag--no">거절</span></th><td>친구 방을 실시간으로 보는 기능은 마감 뒤로 미루자</td><td>마감 전에 넣기</td><td>친구 기능을 적극적으로 해 달라는 말이 있었다. 서버 보안을 시험한 뒤 올렸다</td></tr></tbody></table>
+    <table class="aitab"><thead><tr><th></th><th scope="col">AI 제안</th><th scope="col">내가 한 것</th><th scope="col">왜</th></tr></thead><tbody><tr><th scope="row"><span class="tag tag--pick">고름</span></th><td>기록을 받는 화면 3가지<br>① 캐릭터가 「점심 뭐 먹었어요?」 하고 묻기<br>② 기분 버튼부터 하나씩 보여 주기<br>③ 지금 화면에 「먹은 것·운동·잠」 이름표만 달기</td><td>①을 골랐다</td><td>사람들이 입력해야 한다는 걸 전혀 모를 것 같았다</td></tr><tr><th scope="row"><span class="tag tag--fix">고침</span></th><td>기분·잠 질문에는 누르는 대답 버튼(좋아·보통·힘들어 등)을 남기자</td><td>버튼을 전부 지우고, 입력칸 안에 예시 글을 넣었다 (잠: 「예: 7시간」)</td><td>대화처럼 보여야 했다. 그런데 처음 온 사람이 막혀서, V3에서 첫 대화에만 다시 넣었다</td></tr><tr><th scope="row"><span class="tag tag--fix">고침</span></th><td>대답을 단어 메모장으로 알아듣게 하자 (김밥·7시간·좋아 같은 말을 적어 두고 맞춰 보기)</td><td>메모장은 크게 늘리고, 메모장에 없는 말은 AI API를 불러 대답하게 했다</td><td>메모장만으로는 「오늘 시험 망쳤어」 같은 말에 대화가 안 이어졌다</td></tr><tr><th scope="row"><span class="tag tag--no">거절</span></th><td>14일 동안 사람들에게 먼저 써 보게 하고, 기능은 그 결과를 보고 만들자</td><td>마을·친구까지 먼저 다 만들어서 보여 주기</td><td>일단 만들어서 내는 게 낫다고 봤다</td></tr><tr><th scope="row"><span class="tag tag--no">거절</span></th><td>코인·레벨 같은 숫자 보상은 넣지 말자 (처음 정한 원칙)</td><td>코인·가게·레벨을 넣기</td><td>돌아오는 사람만 생각했고, 매일 오는 사람에게 줄 보상이 없었다</td></tr><tr><th scope="row"><span class="tag tag--no">거절</span></th><td>친구 방을 실시간으로 보는 기능은 마감 뒤로 미루자</td><td>마감 전에 넣기</td><td>친구 기능을 적극적으로 해 달라는 말이 있었다. 서버 보안을 시험한 뒤 올렸다</td></tr></tbody></table>
   </div>
   <div class="vn"><h2>AI 제안에서 고르고, 고치고, 거절한 것</h2></div>
 </section>
@@ -125,14 +125,11 @@
 <section class="s s--part"><div class="part"><img class="px" src="img/char.png" alt=""><h2>지금</h2><p>V3까지 오고 나서</p></div></section>
 
 <section class="s">
-  <div class="stage stage--check">
-    <div class="check-wrap"><p class="zero">버그 발생률 <b>0</b></p><dl class="check">
-      <div><dt>확인한 화면</dt><dd>새로 온 사람처럼 처음부터 · 폰 390 · 작은 폰 375×667 · 320 · 컴퓨터</dd></div>
-      <div><dt>확인한 상황</dt><dd>잡담부터 하기 · 지난 날 기록하는 중 · 다시 방문 · 기록 계산 검사(check.js)</dd></div>
-      <div><dt>올리기 전에 고친 것</dt><dd>「그냥 쉬었어」가 기분 「보통」으로 남던 것 → 쉰 날로<br>작은 폰에서 버튼이 대화창 위로 잘리던 것 → 항상 맨 아래에</dd></div>
-    </dl></div>
+  <div class="stage stage--two">
+    <figure><figcaption>V1 처음 화면 (11월 18일)</figcaption><img class="shot" src="img/v1.png" alt="V1 처음 화면: 지금 기분은 어때요? 질문과 빈 입력칸"></figure>
+    <figure><figcaption>V3 처음 화면 (12월 5일)</figcaption><img class="shot" src="img/v3.png" alt="V3 처음 화면: 오늘 뭐 했는지 한 줄만 말해 달라는 인사와 밥 먹었어, 잘 잤어, 그냥 쉬었어 버튼"></figure>
   </div>
-  <div class="vn"><h2>V3는 버그 없이 올렸다</h2><p>올리기 전에 처음 온 사람처럼 써 보며 확인했다. 그 과정에서 찾은 버그 2개는 고치고 12월 5일에 올렸다.</p></div>
+  <div class="vn"><h2>처음 화면은 이렇게 바뀌었다</h2><p>V1은 「지금 기분은 어때요?」와 빈 입력칸뿐이었다. V3는 캐릭터가 먼저 인사하고, 누르기만 하면 되는 대답 버튼 3개가 있다. 올리기 전에 처음 온 사람처럼 써 보며 찾은 버그 2개를 고치고 12월 5일에 올렸다.</p></div>
 </section>
 
 <section class="s">
