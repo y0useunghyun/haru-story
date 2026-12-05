@@ -28,14 +28,6 @@
   </div>
 </section>
 
-<section class="s s--yellow">
-  <div class="stage stage--open">
-    <img class="shot" src="img/v1.png" alt="하루 V1 첫 화면: 방 아래에 대화창이 있음">
-    <div class="crop crop--chat"><img src="img/v1-chat.png" alt="대화창을 크게 본 모습: 지금 기분은 어때요? 아래에 빈 입력칸"></div>
-  </div>
-  <div class="vn"><h2>당연히 누를 줄 알았다</h2><p>하루를 시작하면 처음 만나는 V1 화면. 대화창이 바로 밑에 있다. 그런데 무엇부터 말해야 할지 모르겠다는 사람이 있었다.</p></div>
-</section>
-
 <section class="s">
   <div class="stage stage--from">
     <figure><img class="shot" src="img/health.jpg" alt="아이폰 건강 앱 요약 화면"><figcaption>아이폰 건강 데이터</figcaption></figure>
@@ -63,6 +55,14 @@
     <blockquote class="r"><p>챙김을 받는 것 같았다.</p><cite>30대 공무원</cite></blockquote>
   </div>
   <div class="vn"><h2>딱딱할 줄 알았는데 따뜻하다고 했다</h2><p>AI API로 불러오는 대답이라 딱딱할 줄 알았다. 11월 19일부터 30일까지 처음 들어온 17명(20대 13명, 30대 이상 4명) 중 4명이 공감이나 챙김을 받는 느낌을 말했다.</p></div>
+</section>
+
+<section class="s">
+  <div class="stage stage--open">
+    <img class="shot" src="img/v1.png" alt="하루 V1 첫 화면: 방 아래에 대화창이 있음">
+    <div class="crop crop--chat"><img src="img/v1-chat.png" alt="대화창을 크게 본 모습: 지금 기분은 어때요? 아래에 빈 입력칸"></div>
+  </div>
+  <div class="vn"><h2>당연히 누를 줄 알았다</h2><p>하루를 시작하면 처음 만나는 V1 화면. 대화창이 바로 밑에 있다. 그런데 무엇부터 말해야 할지 모르겠다는 사람이 있었다.</p></div>
 </section>
 
 <section class="s">
@@ -132,6 +132,11 @@ const [up, down] = document.querySelectorAll('.side__b');
 document.querySelector('.side').onclick = e => { const b = e.target.closest('[data-step]'); if (b) go((going ?? nearest()) + +b.dataset.step); };
 const mark = () => { const i = going ?? nearest(); up.hidden = i === 0; down.hidden = i === slides.length - 1; };
 addEventListener('scroll', mark, {passive:true}); mark();
+// 화면 위쪽 반을 누르면 이전 장, 아래쪽 반은 다음 장 (컴퓨터에서만. 버튼·링크·영상·글자 고르기는 그대로)
+const desk = matchMedia('(min-width:900px) and (min-height:600px)');
+const half = e => desk.matches && !e.target.closest('a,button,video,nav') ? (e.clientY < innerHeight / 2 ? -1 : 1) : 0;
+addEventListener('click', e => { const d = half(e); if (d && !getSelection().toString()) go((going ?? nearest()) + d); });
+addEventListener('pointermove', e => { const d = half(e); document.documentElement.dataset.half = d < 0 ? 'up' : d > 0 ? 'down' : ''; }, {passive:true});
 const video = document.querySelector('video');
 if (still) video.controls = true;
 else new IntersectionObserver(([e]) => { if (e.isIntersecting) video.play().catch(() => { video.controls = true; }); else video.pause(); }, {threshold:.4}).observe(video);

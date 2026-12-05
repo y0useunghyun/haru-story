@@ -29,6 +29,8 @@ img,video{display:block}
 .side__b{width:44px;height:44px;padding:0;border:2px solid var(--ink);border-radius:50%;background:#fff;box-shadow:3px 3px 0 var(--ink);color:var(--ink);font-size:14px;line-height:1;cursor:pointer}
 .side__b:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--ink)}
 .side__b[hidden]{display:block;visibility:hidden}
+[data-half=up] .s{cursor:n-resize}
+[data-half=down] .s{cursor:s-resize}   /* 위·아래 반 누르기 힌트는 커서만 */
 :focus-visible{outline:3px solid #B3502A;outline-offset:3px}
 
 /* 폰 화면 */
