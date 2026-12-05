@@ -50,6 +50,9 @@ img,video{display:block}
 .aitab td:nth-child(3){width:22%;font-weight:600}
 /* V3 점검 */
 .stage--check{width:100%;max-width:1180px;margin:0 auto}
+.check-wrap{width:100%}
+.zero{margin:0 0 clamp(16px,4vh,40px);font-size:clamp(20px,2vw,30px);font-weight:500}
+.zero b{font-family:'Galmuri11','IBM Plex Sans KR',sans-serif;font-weight:400;font-size:2.4em;margin-left:8px}
 .check{display:grid;gap:clamp(14px,3vh,28px);width:100%}
 .check div{display:grid;grid-template-columns:11em 1fr;gap:16px;align-items:baseline;padding-bottom:clamp(14px,3vh,28px);border-bottom:2px dashed rgba(59,42,32,.25)}
 .check dt{font-size:clamp(15px,1.3vw,19px);font-weight:600}
