@@ -98,8 +98,8 @@ cite{display:block;margin-top:12px;font-style:normal;font-size:clamp(16px,1.4vw,
   .s{height:100vh;height:100dvh;scroll-snap-align:start;overflow:hidden;padding-inline:calc(var(--pad) + 52px)}   /* 옆 버튼 자리 */
   .cover{padding-inline:var(--pad)}
 }
-/* 낮은 화면 (윈도우 배율 125~150% 노트북): 글상자를 줄여 자료 자리를 남김 */
-@media (min-width:900px) and (max-height:700px){
+/* 낮은 화면 (윈도우 배율 125~150% 노트북, 1536×730 포함): 글상자를 줄여 자료 자리를 남김 */
+@media (min-width:900px) and (max-height:760px){
   .s{--pad:26px;gap:18px}
   .vn{padding:14px 24px}
   .vn h2{font-size:clamp(22px,2.5vw,33px)}
