@@ -5,22 +5,35 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>하루 — 당연히 누를 줄 알았다</title>
 <meta name="description" content="하루를 만들고, 사람들에게 보여 주고, 고친 과정. 유승현">
+<meta property="og:title" content="하루 — 당연히 누를 줄 알았다">
+<meta property="og:description" content="하루를 만들고, 사람들에게 보여 주고, 고친 과정. 유승현">
+<meta property="og:image" content="https://y0useunghyun.github.io/haru-story/img/og.png">
+<meta property="og:url" content="https://y0useunghyun.github.io/haru-story/">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#FFC93C">
 <link rel="icon" href="img/char.png">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/galmuri@2.40.3/dist/galmuri.css">
+<link rel="preload" href="font/Galmuri11.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <main>
 
+<section class="s s--yellow cover">
+  <div class="cover__in">
+    <h1><img class="px cover__logo" src="img/logo.png" alt="하루"></h1>
+    <img class="cover__art" src="img/title-art.png" alt="노을 진 언덕의 작은 집 앞에 캐릭터가 서 있는 하루 시작 화면">
+    <p><b>오늘 뭐 했는지,<br>작은 친구가 먼저 물어봐요</b><br>웹/앱 디자인 최종발표, 유승현</p>
+    <button type="button" id="enter">하루 발표 시작</button>
+  </div>
+</section>
+
 <section class="s s--yellow">
   <div class="stage stage--open">
-    <img class="px logo" src="img/logo.png" alt="하루">
-    <img class="px hero" src="img/char.png" alt="하루의 도트 캐릭터">
-    <div class="bigsay" role="img" aria-label="비어 있는 대화 입력칸"><span>예: 좋아, 그냥 그래</span><i>↑</i></div>
+    <img class="shot" src="img/v1.png" alt="하루 V1 첫 화면: 방 아래에 대화창이 있음">
+    <div class="crop crop--chat"><img src="img/v1-chat.png" alt="대화창을 크게 본 모습: 지금 기분은 어때요? 아래에 빈 입력칸"></div>
   </div>
-  <div class="vn"><h1>당연히 누를 줄 알았다</h1><p>웹/앱 디자인 최종발표, 유승현</p></div>
+  <div class="vn"><h2>당연히 누를 줄 알았다</h2><p>하루를 시작하면 처음 만나는 V1 화면. 대화창이 바로 밑에 있다.</p></div>
 </section>
 
 <section class="s">
@@ -49,7 +62,7 @@
     <blockquote><p>끝 말 대부분 ~~했구나해서 내가 한 말에 공감을 잘해주는 것 같아 대화하는 느낌이 강했음</p><cite>20대 공대 대학생</cite></blockquote>
     <blockquote class="r"><p>챙김을 받는 것 같았다.</p><cite>30대 공무원</cite></blockquote>
   </div>
-  <div class="vn"><h2>딱딱할 줄 알았는데 따뜻하다고 했다</h2><p>AI API로 불러오는 대답이라 딱딱할 줄 알았다. 11월 19일부터 30일까지 처음 들어온 17명 중 4명이 공감이나 챙김을 받는 느낌을 말했다.</p></div>
+  <div class="vn"><h2>딱딱할 줄 알았는데 따뜻하다고 했다</h2><p>AI API로 불러오는 대답이라 딱딱할 줄 알았다. 11월 19일부터 30일까지 처음 들어온 17명(20대 13명, 30대 이상 4명) 중 4명이 공감이나 챙김을 받는 느낌을 말했다.</p></div>
 </section>
 
 <section class="s">
@@ -79,8 +92,17 @@
 </section>
 
 <section class="s s--yellow">
-  <div class="stage"><img class="shot" src="img/home.png" alt="지금의 하루 홈 화면"></div>
-  <div class="vn"><h2>캐릭터와 정은 생겼지만 꾸준함은 아직이다</h2><p>17명 중 다시 들어온 사람은 4명이다. 더 오래 이어졌다고 답했지만 첫 방문 기록만 있는 사람도 3명 있었다.</p><a class="go" href="https://y0useunghyun.github.io/haru2/">하루 열어보기</a></div>
+  <div class="stage stage--end">
+    <div class="count" role="img" aria-label="처음 들어온 17명 중 다시 들어온 사람 4명, 첫 방문 기록만 있는 사람 13명. 13명 중 3명은 더 오래 이어졌다고 답했다.">
+      <p><b>4명</b> 다시 들어왔다</p>
+      <div class="row"><img class="px" src="img/char.png" alt=""><img class="px" src="img/char.png" alt=""><img class="px" src="img/char.png" alt=""><img class="px" src="img/char.png" alt=""></div>
+      <p><b>13명</b> 첫 방문 기록만 있다</p>
+      <div class="row row--once"><img class="px" src="img/char.png" alt=""><img class="px" src="img/char.png" alt=""><img class="px" src="img/char.png" alt=""><img class="px" src="img/char.png" alt=""><img class="px" src="img/char.png" alt=""><img class="px" src="img/char.png" alt=""><img class="px" src="img/char.png" alt=""><img class="px" src="img/char.png" alt=""><img class="px" src="img/char.png" alt=""><img class="px" src="img/char.png" alt=""><img class="px" src="img/char.png" alt=""><img class="px" src="img/char.png" alt=""><img class="px" src="img/char.png" alt=""><span>“더 오래 이어짐”</span></div>
+      <small>11월 19일~30일 관찰 기록, 처음 들어온 17명. 이 중 5명은 마지막 이틀에 들어왔다.</small>
+    </div>
+    <img class="shot" src="img/home.png" alt="지금의 하루 홈 화면">
+  </div>
+  <div class="vn"><h2>캐릭터와 정은 생겼지만 꾸준함은 아직이다</h2><p>17명 중 다시 들어온 사람은 4명이다. 3명은 더 오래 이어졌다고 답했지만 첫 방문 기록만 있었다.</p><a class="go" href="https://y0useunghyun.github.io/haru2/">하루 열어보기</a></div>
 </section>
 
 </main>
@@ -88,14 +110,21 @@
 // 발표용: 방향키·스페이스로 한 장씩. 영상은 보일 때만 재생
 const slides = [...document.querySelectorAll('.s')];
 const still = matchMedia('(prefers-reduced-motion:reduce)').matches;
+const nearest = () => slides.reduce((a, s, i) => Math.abs(s.getBoundingClientRect().top) < Math.abs(slides[a].getBoundingClientRect().top) ? i : a, 0);
+let going = null, timer;   // 넘어가는 중에 또 누르면 그다음 장으로 (리모컨을 빠르게 눌러도 안 씹히게)
+function go(i){
+  going = Math.max(0, Math.min(slides.length - 1, i));
+  slides[going].scrollIntoView({behavior:still ? 'auto' : 'smooth'});
+  clearTimeout(timer); timer = setTimeout(() => { going = null; }, 900);
+}
 addEventListener('keydown', e => {
-  if (e.metaKey || e.ctrlKey || e.altKey || e.target.closest('a,video')) return;
-  const step = {ArrowRight:1, ArrowDown:1, PageDown:1, ' ':e.shiftKey ? -1 : 1, ArrowLeft:-1, ArrowUp:-1, PageUp:-1}[e.key];
-  if (!step) return;
-  e.preventDefault();
-  const now = slides.reduce((a, s, i) => Math.abs(s.getBoundingClientRect().top) < Math.abs(slides[a].getBoundingClientRect().top) ? i : a, 0);
-  slides[Math.max(0, Math.min(slides.length - 1, now + step))].scrollIntoView({behavior:still ? 'auto' : 'smooth'});
+  if (e.metaKey || e.ctrlKey || e.altKey || (e.key === ' ' && e.target.closest('a,button,video'))) return;
+  const now = going ?? nearest();
+  const to = {ArrowRight:now + 1, ArrowDown:now + 1, PageDown:now + 1, ' ':now + (e.shiftKey ? -1 : 1), ArrowLeft:now - 1, ArrowUp:now - 1, PageUp:now - 1, Home:0, End:slides.length - 1}[e.key];
+  if (to === undefined) return;
+  e.preventDefault(); go(to);
 });
+document.getElementById('enter').onclick = e => { e.currentTarget.blur(); go(1); };
 const video = document.querySelector('video');
 if (still) video.controls = true;
 else new IntersectionObserver(([e]) => { if (e.isIntersecting) video.play().catch(() => { video.controls = true; }); else video.pause(); }, {threshold:.4}).observe(video);
