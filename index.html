@@ -14,7 +14,7 @@
 <link rel="icon" href="img/char.png">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600&display=swap">
 <link rel="preload" href="font/Galmuri11.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=f832b983">
+<link rel="stylesheet" href="style.css?v=46fd14be">
 </head>
 <body>
 <main>
@@ -120,7 +120,7 @@
 </section>
 
 </main>
-<nav class="side" aria-label="장 넘기기"><button type="button" class="side__b" data-step="-1" aria-label="이전 장">▲</button><button type="button" class="side__b" data-step="1" aria-label="다음 장">▼</button></nav>
+<nav class="side" aria-label="장 넘기기"><button type="button" class="side__b side__m" aria-pressed="false" aria-label="음악">♪</button><button type="button" class="side__b" data-step="-1" aria-label="이전 장">▲</button><button type="button" class="side__b" data-step="1" aria-label="다음 장">▼</button></nav>
 <script>
 // 발표용: 방향키·스페이스로 한 장씩. 영상은 보일 때만 재생
 const slides = [...document.querySelectorAll('.s')];
@@ -142,10 +142,14 @@ addEventListener('keydown', e => {
 document.getElementById('enter').onclick = e => { e.currentTarget.blur(); go(1); };
 document.querySelector('[data-go]').onclick = e => { e.currentTarget.blur(); go(0); };
 // 옆 버튼: 하루의 .deco 버튼 모양. 첫 장엔 ▲, 마지막 장엔 ▼ 없음
-const [up, down] = document.querySelectorAll('.side__b');
+const [up, down] = document.querySelectorAll('.side [data-step]');
 document.querySelector('.side').onclick = e => { const b = e.target.closest('[data-step]'); if (b) go((going ?? nearest()) + +b.dataset.step); };
 const mark = () => { const i = going ?? nearest(); up.hidden = i === 0; down.hidden = i === slides.length - 1; };
 addEventListener('scroll', mark, {passive:true}); mark();
+// 음악: Apple Cider (Zane Little Music, CC0). 발표 중엔 말과 겹치니 기본은 꺼짐, ♪ 로 켜기
+const bgm = new Audio('bgm.mp3'); bgm.loop = true; bgm.volume = .2; bgm.preload = 'none';
+const mBtn = document.querySelector('.side__m');
+mBtn.onclick = () => { const on = mBtn.getAttribute('aria-pressed') !== 'true'; mBtn.setAttribute('aria-pressed', on); if (on) bgm.play().catch(() => mBtn.setAttribute('aria-pressed', false)); else bgm.pause(); mBtn.blur(); };
 // 화면 위쪽 반을 누르면 이전 장, 아래쪽 반은 다음 장 (컴퓨터에서만. 버튼·링크·영상·글자 고르기는 그대로)
 const desk = matchMedia('(min-width:900px) and (min-height:600px)');
 const half = e => desk.matches && !e.target.closest('a,button,video,nav') ? (e.clientY < innerHeight / 2 ? -1 : 1) : 0;

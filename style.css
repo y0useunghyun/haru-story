@@ -34,6 +34,7 @@ img,video{display:block}
 .part img{width:clamp(48px,5vw,72px);margin:0 auto}
 .part h2{margin-top:clamp(16px,3vh,28px);font-family:'Galmuri11','IBM Plex Sans KR',sans-serif;font-weight:400;font-size:clamp(48px,7vw,104px);line-height:1.1}
 .part p{margin-top:clamp(10px,2vh,18px);font-size:clamp(17px,1.8vw,26px);font-weight:500}
+.side__m[aria-pressed=true]{background:var(--yellow)}
 .side__b[hidden]{display:block;visibility:hidden}
 [data-half=up] .s{cursor:n-resize}
 [data-half=down] .s{cursor:s-resize}   /* 위·아래 반 누르기 힌트는 커서만 */
